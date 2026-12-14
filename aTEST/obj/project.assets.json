@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\amirm\\source\\repos\\aTEST\\aTEST\\aTEST.csproj",
+      "projectUniqueName": "D:\\git hub\\aTEST\\aTEST.csproj",
       "projectName": "aTEST",
-      "projectPath": "C:\\Users\\amirm\\source\\repos\\aTEST\\aTEST\\aTEST.csproj",
+      "projectPath": "D:\\git hub\\aTEST\\aTEST.csproj",
       "packagesPath": "C:\\Users\\amirm\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\amirm\\source\\repos\\aTEST\\aTEST\\obj\\",
+      "outputPath": "D:\\git hub\\aTEST\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
