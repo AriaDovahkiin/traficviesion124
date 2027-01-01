@@ -1,28 +1,23 @@
 
-name: CSharp Build Workflow
+name: Python Project Execution
 
 on:
   push:
-    branches: [ "main" ]
-
-  pull_request:
-    branches: [ "main" ]
+    branches: [ main ]
+  workflow_dispatch:
 
 jobs:
-  build:
+  run-project:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: Setup .NET
-        uses: actions/setup-dotnet@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
         with:
-          dotnet-version: '8.0.x'
+          python-version: '3.12'
 
-      - name: Restore Dependencies
-        run: dotnet restore aTEST.sln
-
-      - name: Build Project
-        run: dotnet build aTEST.sln --configuration Release --no-restore
+      - name: Run Python Project
+        run: python main.py
